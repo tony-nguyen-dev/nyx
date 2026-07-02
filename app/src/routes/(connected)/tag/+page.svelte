@@ -1,7 +1,5 @@
 <script>
 	import { enhance } from '$app/forms';
-	// import { createDeferred } from '$lib/util';
-	// import { toast } from 'svelte-sonner';
 	import { Button } from '$lib/components/ui/button/index.js';
 	import { Input } from '$lib/components/ui/input/index.js';
 	import { Label } from '$lib/components/ui/label/index.js';
@@ -62,7 +60,7 @@
 
 <section>
 	<h2>All tags</h2>
-	<div class="flex flex-row flex-wrap gap-x-2 gap-y-2.5">
+	<div class="flex flex-row flex-wrap justify-evenly gap-x-2 gap-y-2.5">
 		{#each data.tagUserAll as aTag (aTag.id)}
 			<article
 				class="w-fit rounded-full border px-2 py-0.5 text-sm dark:border-white dark:bg-black"

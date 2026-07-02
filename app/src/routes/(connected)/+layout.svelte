@@ -1,8 +1,6 @@
 <script lang="ts">
 	import '../../app.css';
 	import type { LayoutProps } from './$types';
-	import favicon from '$lib/assets/favicon.svg';
-	import { ModeWatcher } from 'mode-watcher';
 	import SunIcon from '@lucide/svelte/icons/sun';
 	import MoonIcon from '@lucide/svelte/icons/moon';
 	import SolarDumbbellLargeMinimalisticOutline from '@iconify-svelte/solar/dumbbell-large-minimalistic-outline';
@@ -18,13 +16,6 @@
 	let { data, children }: LayoutProps = $props();
 </script>
 
-<svelte:head>
-	<link rel="icon" href={favicon} />
-</svelte:head>
-
-<ModeWatcher />
-<!-- <Toaster position="top-center" richColors /> -->
-<!-- test -->
 <div class="flex w-full flex-col">
 	<main class="grid grow auto-rows-min gap-y-2 overflow-y-auto px-3 py-3">
 		{@render children?.()}
