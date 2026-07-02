@@ -30,7 +30,7 @@ import {
 import { error, fail, redirect } from '@sveltejs/kit';
 import dayjs from 'dayjs';
 import relativeTime from 'dayjs/plugin/relativeTime';
-import { _requireLogin } from '../+page.server.js';
+import { _requireLogin } from '../../../(connected)/workout/+page.server';
 import type { Actions } from './$types.js';
 
 export async function load({ params }) {

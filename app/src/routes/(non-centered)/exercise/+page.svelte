@@ -15,7 +15,7 @@
 		</div>
 	</header>
 	<div class="grid grow items-center">
-		<ul class="flex flex-row flex-wrap justify-center gap-x-2.5 gap-y-2">
+		<ul class="flex flex-row flex-wrap justify-center gap-x-2.5 gap-y-2.5">
 			{#each data.exerciseMap as [i, anExercise] (i)}
 				<li>
 					<a href={resolve(`/(connected)/exercise/[exerciseId]`, { exerciseId: i.toString() })}>
