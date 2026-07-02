@@ -206,6 +206,7 @@ export async function getWorkout(userId: string, workoutId: number) {
 	});
 }
 
+export type UserInfo = Awaited<ReturnType<typeof getUser>>;
 export async function getUser(userId: string) {
 	return await db.query.user.findFirst({ where: eq(table.user.id, userId) });
 }
